@@ -1,2 +1,17 @@
 # Data-Conditioning-Workflows-for-LC-MS-MS
 R based program for data conditioning workflows designed to optimize normalization, transformation, and scaling of LC-MS/MS data from diverse biological samples with complex chemical matrices. This data conditioning program takes LC-MS/MS data and metadata as input and provides visualizations of many workflow options for data conditioning.
+
+# Overview
+This R program utilizes multiple normalization, transformation, and scaling workflows to condition LC-MS/MS data for appropriate skewness, ideal variation between samples, and optimal discriminant analyses of biological groups with appropriate statistical parameters. While analyzing and visualizing raw LC-MS/MS data can be important for global analyses, maintaining biological differences, and interpreting results without modifying data, raw LC-MS/MS is often skewed and filled with zeroes and very large abundance differences between features which may perturb statistical analyses and biological interpretations. Therefore, scientists utilize data conditioning methods to clean up LC-MS/MS data for appropriate downstream analyses.
+
+While there are many options for data conditioning workflows, there are no standard data conditioning methods for untargeted metabolomics studies. The lack of results-based recommendations for how to condition LC-MS/MS data reflects the diverse applications of metabolomics, many instrument types, and lack of comprehensive comparisons of data conditioning workflows. Our program here serves as a platform for scientists to analyze their LC-MS/MS data with many types of data conditioning methods while providing visual and statistical outputs that guide scientists to choose the correct, project-tailored data conditioning for their metabolomics studies.
+
+
+# Get started
+Download full R program here.
+
+As input, the program requires two input files:
+- feature table
+- metadata file
+
+# Getting help
