@@ -12,7 +12,8 @@ Download full R data conditioning program here (INSERT LINK TO R PROGRAM DOWNLOA
 This program also makes uses of the R package [mpactr](https://github.com/mums2/mpactr/blob/main/README.md) to initially filter metabolomics features prior to data conditioning.
 
 As input, the program requires two input files:
-- feature table - 
-- metadata file
+- feature table - a csv file containing LC-MS/MS features and abundances across sample injections, formatted for mpactr.
+- metadata file - a csv file containing the same sample injections names from the feature table with categories for sample codes and biological groups, formatted for mpactr.
 
+After filtering features using your chosen parameters with the mpactr package, internal standards names (if using internal standards) are defined in an internal_standards_list.
 # Getting help
