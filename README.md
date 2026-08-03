@@ -8,10 +8,11 @@ While there are many options for data conditioning workflows, there are no stand
 
 
 # Get started
-Download full R program here.
+Download full R data conditioning program here (INSERT LINK TO R PROGRAM DOWNLOAD).
+This program also makes uses of the R package [mpactr](https://github.com/mums2/mpactr/blob/main/README.md) to initially filter metabolomics features prior to data conditioning.
 
 As input, the program requires two input files:
-- feature table
+- feature table - 
 - metadata file
 
 # Getting help
