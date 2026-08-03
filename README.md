@@ -21,7 +21,7 @@ After filtering features using your chosen parameters with the mpactr package, i
 - Method 1: Raw (no normalization) - data is not normalized and is left as completely raw data.
 - Method 1: Total Ion Count (TIC) Normalization - data is normalized by dividing the intensity of every feature in a sample by the sum of the total ion count for that sample.
 - Method 2: Median Normalization - data is normalized by scaling the values within every sample so that the median intensity of each sample matches the global average median across all of the samples.
-- Method 3: Probabilistic Quotient Normalization (PQN)
+- Method 3: Probabilistic Quotient Normalization (PQN) - data is normalized by
 - Method 4: Internal Standard PQN (IS-PQN)
 
 # Comparing transformation and scaling workflows
