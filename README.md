@@ -16,4 +16,22 @@ As input, the program requires two input files:
 - metadata file - a csv file containing the same sample injections names from the feature table with categories for sample codes and biological groups, formatted for mpactr.
 
 After filtering features using your chosen parameters with the mpactr package, internal standards names (if using internal standards) are defined in an internal_standards_list.
+
+# Comparing normalization methods
+- Method 1: Raw (no normalization) - data is not normalized and is left as completely raw data.
+- Method 1: Total Ion Count (TIC) Normalization - data is normalized by dividing the intensity of every feature in a sample by the sum of the total ion count for that sample.
+- Method 2: Median Normalization - data is normalized by scaling the values within every sample so that the median intensity of each sample matches the global average median across all of the samples.
+- Method 3: Probabilistic Quotient Normalization (PQN)
+- Method 4: Internal Standard PQN (IS-PQN)
+
+# Comparing transformation and scaling workflows
+- Workflow 1: Raw (no transformation or scaling) - data is not transformed or scaled and is left as normalized or completely raw data.
+- Workflow 2:
+- Workflow 3:
+- Workflow 4:
+- Workflow 5:
+- Workflow 6:
+- Workflow 7:
+- Workflow 8:
+- Workflow 9:
 # Getting help
