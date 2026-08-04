@@ -26,12 +26,12 @@ After filtering features using your chosen parameters with the mpactr package, i
 
 # Comparing transformation and scaling workflows
 - Workflow 1: Raw (no transformation or scaling) - data is not transformed or scaled and is left as normalized or completely raw data.
-- Workflow 2: Log2 Transformation -
-- Workflow 3: Cube Root Transformation - 
-- Workflow 4: Auto-Scaling (Z-score) - 
-- Workflow 5: Pareto Scaling - 
-- Workflow 6: Log2 Transformation + Auto-Scaling - 
-- Workflow 7: Log2 Transformation + Pareto Scaling -
-- Workflow 8: Cube Root Transformation + Auto-Scaling - 
-- Workflow 9: Cube Root Transformation + Pareto Scaling - 
+- Workflow 2: Log2 Transformation - data is transformed by applying a log2 function to each data point of feature intensity.
+- Workflow 3: Cube Root Transformation - data is transformed by applying a cube root function to each data point of feature intensity.
+- Workflow 4: Auto-Scaling (Z-score) - data is scaled by shifting the mean to become zero and the standard deviation to become one.
+- Workflow 5: Pareto Scaling - data is scaled by mean-centering across all samples of a feature and then dividing by the square root of the standard deviation for each feature.
+- Workflow 6: Log2 Transformation + Auto-Scaling
+- Workflow 7: Log2 Transformation + Pareto Scaling
+- Workflow 8: Cube Root Transformation + Auto-Scaling
+- Workflow 9: Cube Root Transformation + Pareto Scaling
 # Getting help
