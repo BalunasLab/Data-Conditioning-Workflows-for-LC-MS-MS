@@ -8,7 +8,7 @@ While there are many options for data conditioning workflows, there are no stand
 
 
 # Get started
-Download full R data conditioning script here (INSERT LINK TO R PROGRAM DOWNLOAD).
+Download full R data conditioning script here (https://github.com/BalunasLab/mpact/archive/refs/heads/main.zip).
 These scripts also make uses of the R package [mpactr](https://github.com/mums2/mpactr/blob/main/README.md) to initially filter metabolomics features prior to data conditioning.
 
 There are two (2) scripts made available:
