@@ -18,6 +18,7 @@ There are two (2) scripts made available:
 As input, the script requires two input files:
 - peak table - a csv file containing LC-MS/MS features and abundances across sample injections, formatted for mpactr.
 - metadata file - a csv file containing the same sample injections names from the feature table with categories for sample codes and biological groups, formatted for mpactr.
+
 Example data (human-related extracts and squid-related extracts datasets) can be found in ~/data
 
 After filtering features using your chosen parameters with the mpactr package, internal standards names (if using internal standards) are defined in an internal_standards_list.
