@@ -1,5 +1,5 @@
 # Data Conditioning Workflows for LC-MS/MS
-R based program for data conditioning workflows designed to optimize normalization, transformation, and scaling of LC-MS/MS data from diverse biological samples with complex chemical matrices. This data conditioning program takes LC-MS/MS data and metadata as input and provides visualizations of many workflow options for data conditioning.
+R based script for data conditioning workflows designed to optimize normalization, transformation, and scaling of LC-MS/MS data from diverse biological samples with complex chemical matrices. This data conditioning script takes LC-MS/MS pre-processed peak table and metadata as input and provides visualizations of many workflow options for data conditioning.
 
 # Overview
 This R program utilizes multiple normalization, transformation, and scaling workflows to condition LC-MS/MS data for appropriate skewness, ideal variation between samples, and optimal discriminant analyses of biological groups with appropriate statistical parameters. While analyzing and visualizing raw LC-MS/MS data can be important for global analyses, maintaining biological differences, and interpreting results without modifying data, raw LC-MS/MS is often skewed and filled with zeroes and very large abundance differences between features which may perturb statistical analyses and biological interpretations. Therefore, scientists utilize data conditioning methods to clean up LC-MS/MS data for appropriate downstream analyses.
@@ -8,11 +8,15 @@ While there are many options for data conditioning workflows, there are no stand
 
 
 # Get started
-Download full R data conditioning program here (INSERT LINK TO R PROGRAM DOWNLOAD).
-This program also makes uses of the R package [mpactr](https://github.com/mums2/mpactr/blob/main/README.md) to initially filter metabolomics features prior to data conditioning.
+Download full R data conditioning script here (INSERT LINK TO R PROGRAM DOWNLOAD).
+These scripts also make uses of the R package [mpactr](https://github.com/mums2/mpactr/blob/main/README.md) to initially filter metabolomics features prior to data conditioning.
 
-As input, the program requires two input files:
-- feature table - a csv file containing LC-MS/MS features and abundances across sample injections, formatted for mpactr.
+There are two (2) scripts made available:
+- data_conditioning_no_spikein.R - can be used to evaluate data conditioning metrics based on all metabolomic features.
+- data_conditioning_with_spikein.R - can be used to evaluate data conditioning metrics based on all metabolomic features or just the standards.
+
+As input, the script requires two input files:
+- peak table - a csv file containing LC-MS/MS features and abundances across sample injections, formatted for mpactr.
 - metadata file - a csv file containing the same sample injections names from the feature table with categories for sample codes and biological groups, formatted for mpactr.
 
 After filtering features using your chosen parameters with the mpactr package, internal standards names (if using internal standards) are defined in an internal_standards_list.
@@ -34,4 +38,5 @@ After filtering features using your chosen parameters with the mpactr package, i
 - Workflow 7: Log2 Transformation + Pareto Scaling
 - Workflow 8: Cube Root Transformation + Auto-Scaling
 - Workflow 9: Cube Root Transformation + Pareto Scaling
+  
 # Getting help
