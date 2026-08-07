@@ -1,0 +1,43 @@
+Injection,Sample_Code,Biological_Group
+250402_50MeOH_Blank_pos_JMK_P1B1_1_15569,blank,blank
+250402_50MeOH_Blank_pos_JMK_P1B1_1_15570,blank,blank
+250402_50MeOH_Blank_pos_JMK_P1B1_1_15571,blank,blank
+250402_MixedMonoculture_pos_JMK_P1B6_1_15585,Pseudomicrobiome,Pseudomicrobiome
+250402_MixedMonoculture_pos_JMK_P1B6_1_15592,Pseudomicrobiome,Pseudomicrobiome
+250402_MixedMonoculture_pos_JMK_P1B6_1_15593,Pseudomicrobiome,Pseudomicrobiome
+250402_MixedMonoculture_std2_pos_JMK_P1B5_1_15580,Pseudomicrobiome +std2,Pseudomicrobiome +std2
+250402_MixedMonoculture_std2_pos_JMK_P1B5_1_15586,Pseudomicrobiome +std2,Pseudomicrobiome +std2
+250402_MixedMonoculture_std2_pos_JMK_P1B5_1_15618,Pseudomicrobiome +std2,Pseudomicrobiome +std2
+250402_std2_pos_JMK_P1B2_1_15572,standard mix,standard mix
+250402_std2_pos_JMK_P1B2_1_15573,standard mix,standard mix
+250402_std2_pos_JMK_P1B2_1_15574,standard mix,standard mix
+250402_UM1900B_Media_pos_JMK_P1B4_1_15607,SWT media,SWT media
+250402_UM1900B_Media_pos_JMK_P1B4_1_15609,SWT media,SWT media
+250402_UM1900B_Media_pos_JMK_P1B4_1_15613,SWT media,SWT media
+250402_UM1900B_Media_std2_pos_JMK_P1B3_1_15591,SWT media + std2,SWT media + std2
+250402_UM1900B_Media_std2_pos_JMK_P1B3_1_15594,SWT media + std2,SWT media + std2
+250402_UM1900B_Media_std2_pos_JMK_P1B3_1_15620,SWT media + std2,SWT media + std2
+250402_UM2142_Eggs_10Xdil_pos_JMK_P1C1_1_15582,Egg Clutch 1 10dil,Egg Clutch 1 10dil
+250402_UM2142_Eggs_10Xdil_pos_JMK_P1C1_1_15596,Egg Clutch 1 10dil,Egg Clutch 1 10dil
+250402_UM2142_Eggs_10Xdil_pos_JMK_P1C1_1_15605,Egg Clutch 1 10dil,Egg Clutch 1 10dil
+250402_UM2142_Eggs_10Xdil_std2_pos_JMK_P1B9_1_15606,Egg Clutch 1 10dil + std2,Egg Clutch 1 10dil + std2
+250402_UM2142_Eggs_10Xdil_std2_pos_JMK_P1B9_1_15611,Egg Clutch 1 10dil + std2,Egg Clutch 1 10dil + std2
+250402_UM2142_Eggs_10Xdil_std2_pos_JMK_P1B9_1_15622,Egg Clutch 1 10dil + std2,Egg Clutch 1 10dil + std2
+250402_UM2142_Eggs_pos_JMK_P1B8_1_15578,Egg Clutch 1,Egg Clutch 1
+250402_UM2142_Eggs_pos_JMK_P1B8_1_15599,Egg Clutch 1,Egg Clutch 1
+250402_UM2142_Eggs_pos_JMK_P1B8_1_15608,Egg Clutch 1,Egg Clutch 1
+250402_UM2142_Eggs_std2_pos_JMK_P1B7_1_15595,Egg Clutch 1 + std2,Egg Clutch 1 + std2
+250402_UM2142_Eggs_std2_pos_JMK_P1B7_1_15600,Egg Clutch 1 + std2,Egg Clutch 1 + std2
+250402_UM2142_Eggs_std2_pos_JMK_P1B7_1_15617,Egg Clutch 1 + std2,Egg Clutch 1 + std2
+250402_UM2143_Eggs_10Xdil_pos_JMK_P1C5_1_15584,Egg Clutch 2 10dil,Egg Clutch 2 10dil
+250402_UM2143_Eggs_10Xdil_pos_JMK_P1C5_1_15619,Egg Clutch 2 10dil,Egg Clutch 2 10dil
+250402_UM2143_Eggs_10Xdil_pos_JMK_P1C5_1_15621,Egg Clutch 2 10dil,Egg Clutch 2 10dil
+250402_UM2143_Eggs_10Xdil_std2_pos_JMK_P1C4_1_15583,Egg Clutch 2 10dil + std2,Egg Clutch 2 10dil + std2
+250402_UM2143_Eggs_10Xdil_std2_pos_JMK_P1C4_1_15587,Egg Clutch 2 10dil + std2,Egg Clutch 2 10dil + std2
+250402_UM2143_Eggs_10Xdil_std2_pos_JMK_P1C4_1_15610,Egg Clutch 2 10dil + std2,Egg Clutch 2 10dil + std2
+250402_UM2143_Eggs_pos_JMK_P1C3_1_15581,Egg Clutch 2,Egg Clutch 2
+250402_UM2143_Eggs_pos_JMK_P1C3_1_15598,Egg Clutch 2,Egg Clutch 2
+250402_UM2143_Eggs_pos_JMK_P1C3_1_15604,Egg Clutch 2,Egg Clutch 2
+250402_UM2143_Eggs_std2_pos_JMK_P1C2_1_15579,Egg Clutch 2 + std2,Egg Clutch 2 + std2
+250402_UM2143_Eggs_std2_pos_JMK_P1C2_1_15597,Egg Clutch 2 + std2,Egg Clutch 2 + std2
+250402_UM2143_Eggs_std2_pos_JMK_P1C2_1_15612,Egg Clutch 2 + std2,Egg Clutch 2 + std2
