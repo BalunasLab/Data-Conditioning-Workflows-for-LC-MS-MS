@@ -472,7 +472,7 @@ p_nmds <- ggplot(nmds_plot, aes(x = NMDS1_jittered, y = NMDS2_jittered)) +
   guides(fill = guide_legend(nrow = 2, byrow = TRUE))
 
 print(p_nmds)
-ggsave(paste0(result_path, "nmds_transformation_scaling.pdf"), plot = p_nmds, width = 6, height = 6)
+ggsave(file.path(output_dir, "nmds_transformation_scaling.pdf"), plot = p_nmds, width = 6, height = 6)
 
 # ------------------------------------------------------------------------------
 # 12. PERMANOVA EVALUATION ACROSS WORKFLOWS
@@ -528,7 +528,7 @@ for (wf in workflow_list) {
 
 print("PERMANOVA Screening Summary across workflows:")
 print(permanova_summary)
-write_csv(permanova_summary, paste0(result_path, "permanova_summary.csv"))
+write_csv(permanova_summary, file.path(output_dir, "permanova_summary.csv"))
 
 # ------------------------------------------------------------------------------
 # 13. PAIRWISE PERMANOVA FOR MATRIX GROUPS
